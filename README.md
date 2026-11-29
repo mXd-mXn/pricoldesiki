@@ -25,5 +25,7 @@ fourth prikoldes, created and launched on ESP8266
 
 cool cube on small OLED display
 
+<img width="1920" height="2560" alt="image" src="https://github.com/user-attachments/assets/43669d1f-8755-49a1-b77a-dc4aae82d1a7" />
+
 ## PrikoldesV5
 coming soon...
