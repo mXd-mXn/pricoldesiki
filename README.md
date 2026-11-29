@@ -21,7 +21,9 @@ cool gradient cube
 <img width="802" height="632" alt="{1636C2B0-C58D-402D-AF91-F0308211BDF2}" src="https://github.com/user-attachments/assets/5fde357f-7a85-4b78-94ab-d1d71bc3ce7e" />
 
 ## PrikoldesV4
-coming soon...
+fourth prikoldes, created and launched on ESP8266
+
+cool cube on small OLED display
 
 ## PrikoldesV5
 coming soon...
